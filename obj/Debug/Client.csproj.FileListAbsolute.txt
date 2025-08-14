@@ -1,0 +1,12 @@
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\bin\Debug\Client.exe.config
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\bin\Debug\Client.exe
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\bin\Debug\Client.pdb
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\bin\Debug\SimpleTCP.dll
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\obj\Debug\Client.Form1.resources
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\obj\Debug\Client.Properties.Resources.resources
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\obj\Debug\Client.csproj.GenerateResource.cache
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\obj\Debug\Client.csproj.CoreCompileInputs.cache
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\obj\Debug\Client.exe
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\obj\Debug\Client.pdb
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\obj\Debug\Client.csproj.AssemblyReference.cache
+C:\Users\vgy19\OneDrive\2024\Agility Forge MK1\Software Development\Ethernet TCP Ip Example\Client\obj\Debug\Client.csproj.Up2Date
