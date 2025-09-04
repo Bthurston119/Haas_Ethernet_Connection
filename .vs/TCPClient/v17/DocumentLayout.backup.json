@@ -1,12 +1,52 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\vgy19\\Documents\\Github\\Haas_Ethernet_Connection\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{892D9C51-B639-468C-ADD0-2C6EE4E8A3D4}|Client.csproj|c:\\users\\vgy19\\documents\\github\\haas_ethernet_connection\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{892D9C51-B639-468C-ADD0-2C6EE4E8A3D4}|Client.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vgy19\\OneDrive\\2024\\Agility Forge MK1\\Software Development\\Ethernet TCP Ip Example\\Client\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\vgy19\\Documents\\Github\\Haas_Ethernet_Connection\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\vgy19\\Documents\\Github\\Haas_Ethernet_Connection\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T01:08:25.604Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\vgy19\\OneDrive\\2024\\Agility Forge MK1\\Software Development\\Ethernet TCP Ip Example\\Client\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\2024\\Agility Forge MK1\\Software Development\\Ethernet TCP Ip Example\\Client\\Form1.cs",
+              "ToolTip": "C:\\Users\\vgy19\\OneDrive\\2024\\Agility Forge MK1\\Software Development\\Ethernet TCP Ip Example\\Client\\Form1.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\2024\\Agility Forge MK1\\Software Development\\Ethernet TCP Ip Example\\Client\\Form1.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAkwDAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T00:41:56.416Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
