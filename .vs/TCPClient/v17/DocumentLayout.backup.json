@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\vgy19\\Documents\\Github\\Haas_Ethernet_Connection\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{892D9C51-B639-468C-ADD0-2C6EE4E8A3D4}|Client.csproj|c:\\users\\vgy19\\documents\\github\\haas_ethernet_connection\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{892D9C51-B639-468C-ADD0-2C6EE4E8A3D4}|Client.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{892D9C51-B639-468C-ADD0-2C6EE4E8A3D4}|Client.csproj|c:\\users\\vgy19\\documents\\github\\haas_ethernet_connection\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{892D9C51-B639-468C-ADD0-2C6EE4E8A3D4}|Client.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
@@ -22,6 +26,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\vgy19\\Documents\\Github\\Haas_Ethernet_Connection\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\vgy19\\Documents\\Github\\Haas_Ethernet_Connection\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAtwEMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T18:22:33.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\vgy19\\Documents\\Github\\Haas_Ethernet_Connection\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
@@ -33,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\vgy19\\OneDrive\\2024\\Agility Forge MK1\\Software Development\\Ethernet TCP Ip Example\\Client\\Form1.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\2024\\Agility Forge MK1\\Software Development\\Ethernet TCP Ip Example\\Client\\Form1.cs",

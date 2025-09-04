@@ -49,7 +49,6 @@ namespace Client
             System.Net.IPAddress ip = System.Net.IPAddress.Parse(txtHost.Text);
             client.Connect(txtHost.Text, Convert.ToInt32(txtPort.Text));
 
-
             //client2 = new TcpClient("192.168.4.40", 5051);
             //stream = client2.GetStream();
         }
@@ -65,8 +64,8 @@ namespace Client
         private void btnSend_Click(object sender, EventArgs e)
         {
             //client.WriteLineAndGetReply(txtMessage.Text + "\r\n", TimeSpan.FromSeconds(3));
-            client.WriteLine("\r\n" + txtMessage.Text + "\r\n");
-
+            //client.WriteLine("\r\n" + txtMessage.Text + "\r\n"); //works on Haas
+            client.WriteLine(txtMessage.Text); //Works on Tormach
             //stream = client.GetStream();
             //Byte[] data = System.Text.Encoding.ASCII.GetBytes(command);
             //stream.Write(data, 0, data.Length);

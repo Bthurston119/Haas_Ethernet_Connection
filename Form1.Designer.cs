@@ -54,7 +54,7 @@ namespace Client
             this.txtPort.Name = "txtPort";
             this.txtPort.Size = new System.Drawing.Size(100, 22);
             this.txtPort.TabIndex = 11;
-            this.txtPort.Text = "23";
+            this.txtPort.Text = "1234";
             // 
             // label2
             // 
@@ -71,7 +71,7 @@ namespace Client
             this.txtHost.Name = "txtHost";
             this.txtHost.Size = new System.Drawing.Size(100, 22);
             this.txtHost.TabIndex = 9;
-            this.txtHost.Text = "172.30.95.17";
+            this.txtHost.Text = "172.30.95.50";
             // 
             // label1
             // 
